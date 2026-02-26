@@ -1,0 +1,22 @@
+body{
+    background-color: hsl(312, 91%, 9%);
+    font-family: Arial, sans-serif;
+    color: rgb(191, 189, 189);
+}
+
+
+
+/* const cardStyle = (status) => 
+    return {
+        width: "18rem",
+        backgroundColor: status === "Dead" ? "gray" : "white",
+        border: "1px solid black",
+        padding: "30px",
+        margin: "10px"
+    }
+
+const imgStyle = (status) => {
+    filter: status === "Dead" ? "grayscale(100%)" : "none",
+    width: "100%",
+    height: "auto"
+} */
